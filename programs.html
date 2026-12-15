@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Iron Gym - Training Programs</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: #f8fafc; line-height: 1.6; }
+    nav {
+      background: #020617;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #ef4444;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo { font-size: 1.3rem; font-weight: bold; color: #ffffff; text-decoration: none; }
+    .logo span { color: #ef4444; }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: #cbd5e1; text-decoration: none; font-weight: bold; }
+    .nav-links a:hover, .nav-links a.active { color: #ef4444; }
+    .container { max-width: 1000px; margin: 45px auto; padding: 0 20px; }
+    h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    .subtitle { color: #cbd5e1; margin-bottom: 30px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 20px; }
+    .card {
+      background: #1e293b;
+      padding: 24px;
+      border-radius: 10px;
+      border: 1px solid #334155;
+    }
+    .card h3 { color: #f87171; margin-bottom: 10px; }
+    .tag {
+      display: inline-block;
+      background: #334155;
+      color: #f8fafc;
+      font-size: 0.8rem;
+      padding: 4px 10px;
+      border-radius: 4px;
+      margin-bottom: 12px;
+    }
+    .btn {
+      display: inline-block;
+      background: #ef4444;
+      color: #fff;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      margin-top: 14px;
+    }
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      color: #94a3b8;
+      border-top: 1px solid #1e293b;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">APEX <span>IRON</span> GYM</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="programs.html" class="active">Programs</a>
+      <a href="plans.html">Membership Plans</a>
+      <a href="contact.html">Contact &amp; Join</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Our Training Programs</h1>
+    <p class="subtitle">Choose a structured training track designed around your body goals and schedule.</p>
+
+    <div class="grid">
+      <div class="card">
+        <span class="tag">Mon – Sat &bull; 60 Mins</span>
+        <h3>Strength &amp; Hypertrophy</h3>
+        <p>Focused compound lifts, progressive overload tracking, and targeted muscle-building splits for lean mass gain.</p>
+        <a href="contact.html" class="btn">Enroll Now</a>
+      </div>
+
+      <div class="card">
+        <span class="tag">Daily Batches &bull; 45 Mins</span>
+        <h3>HIIT &amp; Fat Loss</h3>
+        <p>High-intensity interval circuits, battle ropes, sled pushes, and metabolic conditioning for rapid fat burn.</p>
+        <a href="contact.html" class="btn">Enroll Now</a>
+      </div>
+
+      <div class="card">
+        <span class="tag">1-on-1 Sessions</span>
+        <h3>Personal Transformation</h3>
+        <p>Dedicated personal trainer, weekly body composition check-ins, and customized meal &amp; workout planning.</p>
+        <a href="contact.html" class="btn">Enroll Now</a>
+      </div>
+
+      <div class="card">
+        <span class="tag">Beginner Friendly</span>
+        <h3>Mobility &amp; Core Foundation</h3>
+        <p>Build joint stability, core endurance, and proper lifting technique before moving to heavy weights.</p>
+        <a href="contact.html" class="btn">Enroll Now</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Apex Iron Gym &amp; Fitness &bull; Main Boulevard, Johar Town &bull; +92 300 1234567</p>
+  </footer>
+</body>
+</html>
