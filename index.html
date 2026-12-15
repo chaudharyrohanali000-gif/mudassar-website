@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Iron Gym & Fitness</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: #f8fafc; line-height: 1.6; }
+    header {
+      background: linear-gradient(135deg, #1e293b, #0f172a);
+      padding: 60px 20px;
+      text-align: center;
+      border-bottom: 2px solid #ef4444;
+    }
+    header h1 { font-size: 2.5rem; margin-bottom: 10px; color: #ffffff; }
+    header p { color: #cbd5e1; max-width: 600px; margin: 0 auto 24px; }
+    .btn {
+      display: inline-block;
+      background: #ef4444;
+      color: #fff;
+      padding: 12px 24px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    .container { max-width: 1000px; margin: 40px auto; padding: 0 20px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card {
+      background: #1e293b;
+      padding: 24px;
+      border-radius: 10px;
+      border: 1px solid #334155;
+    }
+    .card h3 { color: #f87171; margin-bottom: 10px; }
+    .price { font-size: 1.5rem; font-weight: bold; color: #ffffff; margin: 10px 0; }
+    footer {
+      text-align: center;
+      padding: 30px 20px;
+      color: #94a3b8;
+      border-top: 1px solid #1e293b;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>APEX IRON GYM &amp; FITNESS</h1>
+    <p>Strength training, functional conditioning, and personal coaching designed to build real stamina and discipline.</p>
+    <a href="#plans" class="btn">View Membership Plans</a>
+  </header>
+
+  <div class="container">
+    <h2 style="margin-bottom: 18px;">Training Programs</h2>
+    <div class="grid" style="margin-bottom: 40px;">
+      <div class="card">
+        <h3>Strength &amp; Hypertrophy</h3>
+        <p>Structured barbell, dumbbell, and progressive overload workouts focused on muscle growth and raw strength.</p>
+      </div>
+      <div class="card">
+        <h3>HIIT &amp; Fat Loss</h3>
+        <p>High-intensity circuit sessions and metabolic conditioning to burn calories and improve cardiovascular endurance.</p>
+      </div>
+      <div class="card">
+        <h3>Personal Coaching</h3>
+        <p>One-on-one form correction, weekly progress tracking, and practical nutrition guidance tailored to your goals.</p>
+      </div>
+    </div>
+
+    <h2 id="plans" style="margin-bottom: 18px;">Membership Plans</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Monthly Pass</h3>
+        <div class="price">$29 / mo</div>
+        <p>Full gym floor access during open hours plus basic fitness assessment.</p>
+      </div>
+      <div class="card">
+        <h3>Pro Transformation</h3>
+        <div class="price">$59 / mo</div>
+        <p>Unlimited gym access, group conditioning classes, and custom workout split.</p>
+      </div>
+      <div class="card">
+        <h3>1-on-1 Coaching</h3>
+        <div class="price">$119 / mo</div>
+        <p>Dedicated personal trainer sessions, diet check-ins, and custom goal milestones.</p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Apex Iron Gym &amp; Fitness &bull; Open Daily 6:00 AM – 11:00 PM</p>
+  </footer>
+</body>
+</html>
