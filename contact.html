@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Iron Gym - Contact & Join</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: #f8fafc; line-height: 1.6; }
+    nav {
+      background: #020617;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #ef4444;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo { font-size: 1.3rem; font-weight: bold; color: #ffffff; text-decoration: none; }
+    .logo span { color: #ef4444; }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: #cbd5e1; text-decoration: none; font-weight: bold; }
+    .nav-links a:hover, .nav-links a.active { color: #ef4444; }
+    .container { max-width: 1000px; margin: 45px auto; padding: 0 20px; }
+    h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    .subtitle { color: #cbd5e1; margin-bottom: 30px; }
+    .layout { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 28px; }
+    .box {
+      background: #1e293b;
+      padding: 26px;
+      border-radius: 10px;
+      border: 1px solid #334155;
+    }
+    .box h3 { color: #f87171; margin-bottom: 14px; }
+    .info-item { margin-bottom: 14px; color: #cbd5e1; }
+    .info-item strong { color: #ffffff; display: block; }
+    label { display: block; margin-bottom: 6px; font-weight: bold; color: #e2e8f0; }
+    input, select, textarea {
+      width: 100%;
+      padding: 11px;
+      margin-bottom: 16px;
+      border-radius: 6px;
+      border: 1px solid #475569;
+      background: #0f172a;
+      color: #ffffff;
+      font-size: 0.95rem;
+    }
+    button {
+      width: 100%;
+      background: #ef4444;
+      color: #ffffff;
+      padding: 13px;
+      border: none;
+      border-radius: 6px;
+      font-size: 1rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button:hover { background: #dc2626; }
+    .success-msg {
+      display: none;
+      background: #14532d;
+      border: 1px solid #22c55e;
+      color: #dcfce7;
+      padding: 14px;
+      border-radius: 6px;
+      margin-top: 16px;
+    }
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      color: #94a3b8;
+      border-top: 1px solid #1e293b;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">APEX <span>IRON</span> GYM</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="programs.html">Programs</a>
+      <a href="plans.html">Membership Plans</a>
+      <a href="contact.html" class="active">Contact &amp; Join</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Contact Us &amp; Membership Form</h1>
+    <p class="subtitle">Fill out the registration form below or visit our club directly during working hours.</p>
+
+    <div class="layout">
+      <div class="box">
+        <h3>Gym Contact Information</h3>
+        <div class="info-item">
+          <strong>Address:</strong>
+          Plot 42-B, Main Boulevard, Johar Town, Lahore
+        </div>
+        <div class="info-item">
+          <strong>Phone / WhatsApp:</strong>
+          +92 300 1234567
+        </div>
+        <div class="info-item">
+          <strong>Email:</strong>
+          info@apexirongym.pk
+        </div>
+        <div class="info-item">
+          <strong>Opening Hours:</strong>
+          Monday – Saturday: 6:00 AM – 11:00 PM<br />
+          Sunday: 4:00 PM – 10:00 PM
+        </div>
+      </div>
+
+      <div class="box">
+        <h3>Join / Book a Free Trial</h3>
+        <form id="joinForm" onsubmit="handleSubmit(event)">
+          <label for="fullName">Full Name</label>
+          <input type="text" id="fullName" placeholder="Enter your full name" required />
+
+          <label for="phone">Phone / WhatsApp Number</label>
+          <input type="tel" id="phone" placeholder="03XX-XXXXXXX" required />
+
+          <label for="email">Email Address</label>
+          <input type="email" id="email" placeholder="you@example.com" required />
+
+          <label for="plan">Select Membership Plan</label>
+          <select id="plan">
+            <option value="Starter Pass (PKR 4,000/mo)">Starter Pass (PKR 4,000/mo)</option>
+            <option value="Pro Transformation (PKR 7,500/mo)">Pro Transformation (PKR 7,500/mo)</option>
+            <option value="1-on-1 Personal Coaching (PKR 15,000/mo)">1-on-1 Personal Coaching (PKR 15,000/mo)</option>
+            <option value="Free 1-Day Trial">Free 1-Day Trial</option>
+          </select>
+
+          <label for="goal">Fitness Goal / Message</label>
+          <textarea id="goal" rows="3" placeholder="e.g., Weight loss, muscle gain, evening timing..."></textarea>
+
+          <button type="submit">Submit Application</button>
+        </form>
+        <div id="successMsg" class="success-msg"></div>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Apex Iron Gym &amp; Fitness &bull; Main Boulevard, Johar Town &bull; +92 300 1234567</p>
+  </footer>
+
+  <script>
+    function handleSubmit(event) {
+      event.preventDefault();
+      const name = document.getElementById("fullName").value;
+      const plan = document.getElementById("plan").value;
+      const box = document.getElementById("successMsg");
+      box.style.display = "block";
+      box.innerHTML = "<strong>Thank you, " + name + "!</strong> Your request for <b>" + plan + "</b> has been received. Our team will contact you shortly.";
+      document.getElementById("joinForm").reset();
+    }
+  </script>
+</body>
+</html>
