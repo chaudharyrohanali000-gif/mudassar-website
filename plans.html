@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apex Iron Gym - Membership Plans</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+    body { background: #0f172a; color: #f8fafc; line-height: 1.6; }
+    nav {
+      background: #020617;
+      padding: 16px 24px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      border-bottom: 2px solid #ef4444;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .logo { font-size: 1.3rem; font-weight: bold; color: #ffffff; text-decoration: none; }
+    .logo span { color: #ef4444; }
+    .nav-links { display: flex; gap: 18px; flex-wrap: wrap; }
+    .nav-links a { color: #cbd5e1; text-decoration: none; font-weight: bold; }
+    .nav-links a:hover, .nav-links a.active { color: #ef4444; }
+    .container { max-width: 1000px; margin: 45px auto; padding: 0 20px; }
+    h1 { font-size: 2.2rem; margin-bottom: 10px; }
+    .subtitle { color: #cbd5e1; margin-bottom: 30px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card {
+      background: #1e293b;
+      padding: 28px;
+      border-radius: 10px;
+      border: 1px solid #334155;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .card.featured { border: 2px solid #ef4444; }
+    .card h3 { color: #f87171; margin-bottom: 8px; }
+    .price { font-size: 1.8rem; font-weight: bold; color: #ffffff; margin: 12px 0; }
+    ul { list-style: none; margin: 14px 0 22px; color: #cbd5e1; }
+    ul li { margin-bottom: 8px; }
+    .btn {
+      display: block;
+      text-align: center;
+      background: #ef4444;
+      color: #fff;
+      padding: 12px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    footer {
+      text-align: center;
+      padding: 28px 20px;
+      color: #94a3b8;
+      border-top: 1px solid #1e293b;
+      margin-top: 50px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html" class="logo">APEX <span>IRON</span> GYM</a>
+    <div class="nav-links">
+      <a href="index.html">Home</a>
+      <a href="programs.html">Programs</a>
+      <a href="plans.html" class="active">Membership Plans</a>
+      <a href="contact.html">Contact &amp; Join</a>
+    </div>
+  </nav>
+
+  <div class="container">
+    <h1>Membership Plans</h1>
+    <p class="subtitle">Transparent monthly packages with zero hidden registration charges.</p>
+
+    <div class="grid">
+      <div class="card">
+        <div>
+          <h3>Starter Pass</h3>
+          <div class="price">PKR 4,000 / mo</div>
+          <ul>
+            <li>&#10003; Full Gym Floor Access</li>
+            <li>&#10003; Cardio &amp; Free Weights Zone</li>
+            <li>&#10003; Locker Room &amp; Shower Access</li>
+          </ul>
+        </div>
+        <a href="contact.html" class="btn">Select Starter</a>
+      </div>
+
+      <div class="card featured">
+        <div>
+          <h3>Pro Transformation (Popular)</h3>
+          <div class="price">PKR 7,500 / mo</div>
+          <ul>
+            <li>&#10003; Everything in Starter Pass</li>
+            <li>&#10003; Group HIIT &amp; Conditioning Classes</li>
+            <li>&#10003; Monthly Body Assessment &amp; Diet Chart</li>
+          </ul>
+        </div>
+        <a href="contact.html" class="btn">Select Pro</a>
+      </div>
+
+      <div class="card">
+        <div>
+          <h3>1-on-1 Personal Coaching</h3>
+          <div class="price">PKR 15,000 / mo</div>
+          <ul>
+            <li>&#10003; Dedicated Personal Trainer</li>
+            <li>&#10003; Custom Workout &amp; Nutrition Plan</li>
+            <li>&#10003; Weekly Progress Tracking</li>
+          </ul>
+        </div>
+        <a href="contact.html" class="btn">Select Coaching</a>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>Apex Iron Gym &amp; Fitness &bull; Main Boulevard, Johar Town &bull; +92 300 1234567</p>
+  </footer>
+</body>
+</html>
